@@ -1,5 +1,7 @@
 # StageCam
 
+![StageCam banner](./docs/images/banner.png)
+
 *Turn one wideshot into a fancam for every performer on stage.*
 
 [![Use it now: stagecam.uniphora.com](https://img.shields.io/badge/use%20it%20now-stagecam.uniphora.com-7c3aed?style=flat-square)![Platform: Web](https://img.shields.io/badge/platform-web-111113?style=flat-square)![Runs locally](https://img.shields.io/badge/processing-on--device-111113?style=flat-square)![Built with React](https://img.shields.io/badge/built%20with-React%2019-111113?style=flat-square&logo=react&logoColor=white)![Runtime WebGPU / WASM](https://img.shields.io/badge/runtime-WebGPU%20%7C%20WASM-111113?style=flat-square)![License](https://img.shields.io/badge/license-see%20LICENSE-111113?style=flat-square)](https://stagecam.uniphora.com)
@@ -17,6 +19,8 @@ You don't have to host it yourself: **use our managed instance at [stagecam.unip
 > This project is optimized for larger screens and browsers with WebGPU support. While it works on mobile, expect slower processing speed and degraded experience.
 
 ## ✨ Why StageCam
+
+![StageCam feature overview](./docs/images/features.png)
 
 - 🎯 **Identity that holds.** Performers cross, overlap, leave frame and come back. StageCam keeps each person's track consistent with their faces, motion, and clothing colours.
 - 🎬 **One shot in, many clips out.** Get a fancam per performer from a single wideshot, ready to download individually. No more manual keyframing!

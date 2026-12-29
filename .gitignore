@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local env & secrets
+.env
+.env.*
+!.env.example
+
+# Python / tooling leftovers
+.venv/
+__pycache__/
+*.pt
+runs/
+
+# Large assets: model weights (~90 MB) and sample clips are committed so the
+# Pages build ships a working app. Anything over GitHub's 100 MB hard limit
+# must stay out of git.
+
+# Local backups / snapshots
+backups/
+.backup/

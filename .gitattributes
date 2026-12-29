@@ -1,0 +1,6 @@
+# Custom attributes: .github is not one, so give it its own entry.
+.github linguist-detectable=false
+
+# Bundled model weights and wasm binaries are build inputs, not hand-written code.
+web/public/models/** linguist-vendored
+web/public/ort/** linguist-vendored

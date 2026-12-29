@@ -1,0 +1,35 @@
+{
+  "name": "stagecam",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Turn concert wideshots into vertical fancams, entirely on your device.",
+  "author": "Project Uniphora",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@mediapipe/tasks-vision": "^1.4.0",
+    "@phosphor-icons/react": "^2.1.10",
+    "mediabunny": "^1.66.8",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "playwright": "^1.49.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
+}

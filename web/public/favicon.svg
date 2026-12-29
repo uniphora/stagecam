@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="StageCam">
+  <rect width="64" height="64" rx="16" fill="#111113"/>
+  <text
+    x="32"
+    y="33"
+    text-anchor="middle"
+    dominant-baseline="central"
+    font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="27"
+    font-weight="800"
+    letter-spacing="-1.5"
+    fill="#f7f7f5"
+  >SC</text>
+</svg>
